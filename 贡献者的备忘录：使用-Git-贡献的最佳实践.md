@@ -17,7 +17,7 @@ git clone https://github.com/你的用户名/games
 如果你使用 SSH 协议（可以添加密钥对，从而避免 push 时输入密码）
 
 ```
-git@github.com:你的用户名/games.git
+git clone git@github.com:你的用户名/games.git
 ```
 
 ## 添加上游存储库
@@ -61,5 +61,5 @@ git push -u origin 分支名
 如果你在一个到 github 服务器速率受限的地区，尝试使用代理服务器优化体验
 
 ```
-git config http.proxy 'socks5://127.0.0.1:1080'
+git config --global http.proxy 'socks5://127.0.0.1:1080'
 ```
