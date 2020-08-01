@@ -20,6 +20,20 @@ git clone https://github.com/你的用户名/games
 git clone git@github.com:你的用户名/games.git
 ```
 
+### 如果你在中国大陆，访问 github 可能非常缓慢，可以尝试使用我们的 gitee 镜像，使用如下命令替换上述命令
+
+```
+git clone https://gitee.com/FurryGamesIndex/games.git
+cd games
+
+# 任选其一，SSH 协议配置密钥对后可以避免输入密码
+git remote set-url origin https://github.com/你的用户名/games
+git remote set-url origin git@github.com:你的用户名/games.git
+
+git fetch origin
+git reset --hard origin/master
+```
+
 ## 添加上游存储库
 
 ```
@@ -27,6 +41,12 @@ git remote add upstream https://github.com/FurryGamesIndex/games.git
 ```
 
 > 这在 clone 后只需要进行一次
+
+### 如果你在中国大陆，访问 github 可能非常缓慢，可以尝试使用我们的 gitee 镜像，使用如下命令替换上述命令
+
+```
+git remote add upstream https://gitee.com/FurryGamesIndex/games.git
+```
 
 ## 每次准备添加或改动前
 
