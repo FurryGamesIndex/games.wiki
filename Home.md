@@ -1,1 +1,1 @@
-Welcome to the games wiki!
+Wiki is staging. All pages are not completed now.
