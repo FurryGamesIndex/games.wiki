@@ -12,8 +12,8 @@
 
 ## 贡献指南
 
-- [贡献方式与流程](https://github.com/FurryGamesIndex/games/wiki/贡献方式与流程)
-- [议题格式规范](https://github.com/FurryGamesIndex/games/wiki/议题格式规范)
+- [贡献方式](https://github.com/FurryGamesIndex/games/wiki/贡献方式)
+- [议题填写规范](https://github.com/FurryGamesIndex/games/wiki/议题填写规范)
 - [游戏数据文件编写指南](https://github.com/FurryGamesIndex/games/wiki/游戏数据文件编写指南)
 - [作者数据文件编写指南](https://github.com/FurryGamesIndex/games/wiki/作者数据文件编写指南)
 - [提交拉取请求的注意事项](https://github.com/FurryGamesIndex/games/wiki/提交拉取请求的注意事项)
