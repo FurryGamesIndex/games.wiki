@@ -12,6 +12,8 @@ The following article will list the common types of issues and the requirements 
 
 ## New Game Request
 
+Only one game can be requested in an issue. If you want to request more than one game, please create separate issues.
+
 ### ⚠️Before creating a request
 
 If the game you want to request does not meet the admittance criterion, we will close the issue.
