@@ -64,7 +64,7 @@ Here you should mark one of the following states:
 
 #### Related Links
 
-Here you must fill in the official source of access to the game, and then you can attach links to the game's official social platform accounts, localization resources, etc.
+Here you must fill in the official source of access to the game or release pages, and then you can attach links to the game's official social platform accounts, localization resources, etc.
 
 #### Additional Context
 
