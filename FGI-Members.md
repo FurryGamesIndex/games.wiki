@@ -24,6 +24,10 @@ Editor
 
 [GitHub](https://github.com/967018) | [Twitter](https://twitter.com/COPtimer_1974)
 
+### kaesinol
+Editor, Automated spider developer
+
+[GitHub](https://github.com/kaixinol) | [Telegram](https://t.me/lingsepu)
 
 ## Membership Requirements and Procedure
 
