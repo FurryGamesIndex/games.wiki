@@ -24,6 +24,10 @@ FGI 成員是本專案的正式維護者，享有區別於外部貢獻者的特�
 
 [GitHub](https://github.com/967018) | [Twitter](https://twitter.com/COPtimer_1974)
 
+### 开新诺
+編輯、自動化程式開發者
+
+[GitHub](https://github.com/kaixinol) | [Telegram](https://t.me/lingsepu)
 
 ## 加入條件與流程
 
