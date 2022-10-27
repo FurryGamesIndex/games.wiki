@@ -16,4 +16,4 @@
 - [議題填寫規範](https://github.com/FurryGamesIndex/games/wiki/議題填寫規範)
 - [遊戲資料檔案編寫指南](https://github.com/FurryGamesIndex/games/wiki/遊戲資料檔案編寫指南)
 - [作者資料檔案編寫指南](https://github.com/FurryGamesIndex/games/wiki/作者資料檔案編寫指南)
-- [提交拉取請求的注意事項](https://github.com/FurryGamesIndex/games/wiki/提交拉取請求的注意事項)
+- [建立拉取請求指南](https://github.com/FurryGamesIndex/games/wiki/建立拉取請求指南)

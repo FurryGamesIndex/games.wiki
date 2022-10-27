@@ -16,4 +16,4 @@
 - [议题填写规范](https://github.com/FurryGamesIndex/games/wiki/议题填写规范)
 - [游戏数据文件编写指南](https://github.com/FurryGamesIndex/games/wiki/游戏数据文件编写指南)
 - [作者数据文件编写指南](https://github.com/FurryGamesIndex/games/wiki/作者数据文件编写指南)
-- [提交拉取请求的注意事项](https://github.com/FurryGamesIndex/games/wiki/提交拉取请求的注意事项)
+- [创建拉取请求指南](https://github.com/FurryGamesIndex/games/wiki/创建拉取请求指南)

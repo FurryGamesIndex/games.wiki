@@ -33,4 +33,4 @@ The maintainer can be contacted via Issues or other means to ask for clarificati
 
 - [Read the guide for writing game description files](https://github.com/FurryGamesIndex/games/wiki/Writing-Game-Description-Files)
 - [Read the guide for writing author description files](https://github.com/FurryGamesIndex/games/wiki/Writing-Author-Description-Files)
-- [Read the notes on submitting a pull request](https://github.com/FurryGamesIndex/games/wiki/Notes-on-Submitting-Pull-Requests)
+- [Read the guide for submitting pull requests](https://github.com/FurryGamesIndex/games/wiki/Submitting-Pull-Requests)

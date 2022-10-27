@@ -16,4 +16,4 @@
 - [Filing Issues](https://github.com/FurryGamesIndex/games/wiki/Filing-Issues)
 - [Writing Game Description Files](https://github.com/FurryGamesIndex/games/wiki/Writing-Game-Description-Files)
 - [Writing Author Description Files](https://github.com/FurryGamesIndex/games/wiki/Writing-Author-Description-Files)
-- [Notes on Submitting Pull Requests](https://github.com/FurryGamesIndex/games/wiki/Notes-on-Submitting-Pull-Requests)
+- [Submitting Pull Requests](https://github.com/FurryGamesIndex/games/wiki/Submitting-Pull-Requests)
