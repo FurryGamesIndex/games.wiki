@@ -8,7 +8,18 @@ If you find a new game and want to introduce it to us, find a new mistake and wo
 
 If you disagree with the outcome of an issue, please reply to the issue with a request and your reasons for reconsideration.
 
-The following article will list the common types of issues and the requirements for filling out their content.
+The followings will list the common types of issues and the requirements for filling out their content.
+
+## Contents
+
+- [New Game Request](#new-game-request)
+  - [Before creating a request](#⚠️before-creating-a-request)
+  - [Title](#title)
+  - [Content](#content)
+- [Game Descriptions Review Request](#game-descriptions-review-request)
+  - [Title](#title-1)
+  - [Content](#content-1)
+- [Provisions for Handling Issues by FGI Members](#provisions-for-handling-issues-by-fgi-members)
 
 ## New Game Request
 
@@ -89,8 +100,9 @@ Example:
 
 Here you should fill in the specific revision request, reason, reference and other information.
 
-## 	Provisions for Handling Issues by FGI Members
+## Provisions for Handling Issues by FGI Members
 
+- FGI members should handle assigned issues as soon as possible.
 - If the language of the proposer is not clear, FGI members should reply in both English and Chinese.
 - When closing a completed issue, FGI members should reply to the issue, informing the proposer that processing is complete.
 - When performing actions such as closing a not-planned issue, relabeling, re-triaging an issue that the proposer has self-labeled or self-triaged, or not fully adopting the proposer's opinion, which may be contrary to the proposer's intention, FGI members should reply to the issue, informing the proposer of the specific reasons and the right to apply for reconsideration.
