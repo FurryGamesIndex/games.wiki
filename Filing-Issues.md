@@ -12,14 +12,14 @@ The followings will list the common types of issues and the requirements for fil
 
 ## Contents
 
-- [New Game Request](#new-game-request)
+- [**New Game Request**](#new-game-request)
   - [Before creating a request](#⚠️before-creating-a-request)
   - [Title](#title)
   - [Content](#content)
-- [Game Descriptions Review Request](#game-descriptions-review-request)
+- [**Game Descriptions Review Request**](#game-descriptions-review-request)
   - [Title](#title-1)
   - [Content](#content-1)
-- [Provisions for Handling Issues by FGI Members](#provisions-for-handling-issues-by-fgi-members)
+- [**Provisions for Handling Issues by FGI Members**](#provisions-for-handling-issues-by-fgi-members)
 
 ## New Game Request
 
