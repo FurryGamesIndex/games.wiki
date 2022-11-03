@@ -10,7 +10,7 @@ We love furry fandom and hope to promote the development of furry culture. Creat
 
 ### Suggest games for FGI / Point out errors or mistakes
 
-Limited by team size and nature of our spare time, we may miss some great games or leave errors in some games or author entries. This is definitely not because we are biased against them. If you find us missing games or any errors, please contact us.
+Limited by team size and nature of our spare time, we may miss some great games or leave errors in some games or author entries. This is definitely not because we are biased against them. If you find us missing games or any errors, please contact us. We are open to requests for games of any sexual orientation.
 
 If you would like to sign up for a GitHub account and open a discussion thread on this repository at Issues, that would be great, but reports via Email or Telegram are also very welcome.
 
