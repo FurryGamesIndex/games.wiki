@@ -1,7 +1,5 @@
 **This page was written by post-editing, we are looking for volunteers who are fluent in both Chinese and English to help us with delicate human translation.**
 
-**This specification is currently in trial, welcome to propose revisions to us**
-
 If you find a new game and want to introduce it to us, find a new mistake and would like to alert us, come up with a new idea and want to tell us about it, and so on. You can create an issue in this repository to make a request, comment or suggestion.
 
 **We want you to create issues seriously.​** Note that FGI members have the right to lower the priority of an issue or even close it, depending on the extent to which it does not fit the format. In addition, we may reclassify issues or not fully adopt your comments.
