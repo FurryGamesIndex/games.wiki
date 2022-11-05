@@ -8,7 +8,7 @@ If you disagree with the outcome of an issue, please reply to the issue with a r
 
 The followings will list the common types of issues and the requirements for filling out their content.
 
-## Contents
+## Table of contents
 
 - [**New Game Request**](#new-game-request)
   - [Before creating a request](#⚠️before-creating-a-request)
