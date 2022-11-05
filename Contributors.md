@@ -4,7 +4,34 @@ Thank you for your kind contribution! If you have contributed to FGI, please fee
 
 We also accept anonymous contributions. Anonymous contributors can always choose to be credited to this list.
 
-## List
+## FGI Members
+
+### Utopic Panther
+Leader, Core maintainer
+
+[GitHub](https://github.com/UtopicPanther) | [Telegram](https://t.me/UtopicPanther) | [Twitter](https://twitter.com/UtopicPanther)
+
+### 滑稽HuaJi2333
+Editor
+
+[GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
+
+### 小虎故洞
+Editor
+
+[GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
+
+### 逆戟鲸
+Editor
+
+[GitHub](https://github.com/967018) | [Twitter](https://twitter.com/COPtimer_1974)
+
+### kaesinol
+Editor, Automated spider developer
+
+[GitHub](https://github.com/kaixinol) | [Telegram](https://t.me/lingsepu)
+
+## Other Contributors
 
 ### xiaoxiaohaoa
 Participate in new game submission, entries and documentation editing.
