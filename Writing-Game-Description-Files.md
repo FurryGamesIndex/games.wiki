@@ -854,7 +854,7 @@ To translate the brief description or full description, you should add brief des
 ### Links Name (links-tr)
 
 ```yaml
-links-tr: |
+links-tr:
   "Former link A name": "Translated link A name"
   "Former link B name": "Translated link B name"
   …
