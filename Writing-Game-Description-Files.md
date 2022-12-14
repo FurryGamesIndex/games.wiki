@@ -797,22 +797,20 @@ To insert an image, simply enter the link to the image after the `-` horizontal 
 
 Be careful not to host images containing sensitive information through a image hosting service that prohibits uploading sensitive images, otherwise the image will be easily blocked or deleted.
 
-To embed an HTML video, enter the MIME of the video in the `mime` sub-attribute of `src`, and then enter the video link in the `uri` sub-attribute. A video entry can contain videos in multiple formats, just add more links in the `src` sub-attribute.
+To embed an HTML video, enter the MIME of the video in the `mime` sub-attribute of `video`, and then enter the video link in the `uri` sub-attribute. A video entry can contain videos in multiple formats, just add more links in the `video` attribute.
 
 ```yaml
-  - type: video
-    src:
-      - mime: Video MIME (format A)
-        uri: Video (format A) link 
-      - mime: Video MIME (format B)
-        uri: Video (format B) link 
+  - video:
+    - mime: Video MIME (format A)
+      uri: Video (format A) link 
+    - mime: Video MIME (format B)
+      uri: Video (format B) link 
 ```
 
-To embed a Youtube video, you should fill in the `type` attribute with the value of `youtube` and the subsequent `id` sub-attribute with the identifier of the video.
+To embed a Youtube video, you should fill in the `youtube` attribute with a value of identifier of the video.
 
 ```yaml
-  - type: youtube
-    id: Video identifier
+  - youtube: Video identifier
 ```
 
 
