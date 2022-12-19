@@ -14,11 +14,6 @@ Editor
 
 [GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
 
-### 小虎故洞
-Editor
-
-[GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
-
 ### 逆戟鲸
 Editor
 

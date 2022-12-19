@@ -16,11 +16,6 @@ Editor
 
 [GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
 
-### 小虎故洞
-Editor
-
-[GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
-
 ### 逆戟鲸
 Editor
 
@@ -32,6 +27,11 @@ Editor, Automated spider developer
 [GitHub](https://github.com/kaixinol) | [Telegram](https://t.me/lingsepu)
 
 ## Other Contributors
+
+### 小虎故洞
+Participate in new game submission, entries and documentation editing. Previous FGI Member.
+
+[Furaffinity](https://www.furaffinity.net/user/tiger-jungle/) | [GitHub](https://github.com/TigerCubDen) | [Telegram](https://t.me/KumalParker)
 
 ### xiaoxiaohaoa
 Participate in new game submission, entries and documentation editing.

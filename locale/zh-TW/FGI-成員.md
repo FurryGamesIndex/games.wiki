@@ -14,11 +14,6 @@ FGI 成員是本專案的正式維護者，享有區別於外部貢獻者的特�
 
 [GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
 
-### 小虎故洞
-編輯
-
-[GitHub](https://github.com/HuaJi2333DaDa) | [Telegram](https://t.me/HuaJi2333dada)
-
 ### 逆戟鯨
 編輯
 
