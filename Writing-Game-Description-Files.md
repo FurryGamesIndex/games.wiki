@@ -402,6 +402,7 @@ Used to indicate the species type of main characters in game.
 - rhino
 - panda
 - sheep
+- goat
 
 </details>
 
