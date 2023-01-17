@@ -19,7 +19,7 @@ Editor
 ### 逆戟鲸
 Editor
 
-[GitHub](https://github.com/967018) | [Twitter](https://twitter.com/COPtimer_1974)
+[GitHub](https://github.com/COPtimer) | [Twitter](https://twitter.com/COPtimer_1974)
 
 ### kaesinol
 Editor, Automated spider developer

@@ -15,7 +15,7 @@ FGI 成员是本项目的正式维护者，享有区别于外部贡献者的特�
 ### 逆戟鲸
 编辑
 
-[GitHub](https://github.com/967018) | [Twitter](https://twitter.com/COPtimer_1974)
+[GitHub](https://github.com/COPtimer) | [Twitter](https://twitter.com/COPtimer_1974)
 
 ### 开新诺
 编辑、自动化程序开发者
