@@ -435,7 +435,7 @@ Used to indicate the appearance, sexual behavior, and sexual preferences of the 
 - face-fucking
 - frottage
 - cockslapping
-- face-masturbation
+- masturbation
 - handjob
 - rimjob
 - footjob
