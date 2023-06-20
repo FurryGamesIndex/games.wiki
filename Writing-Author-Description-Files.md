@@ -194,8 +194,8 @@ We have also created URI shorthands for commonly links. Writing shorthand of URL
 | Youtube | youtube:*ID* | youtube.com/*ID* |
 | Pixiv | pixiv:*ID* | pixiv.net/users/*ID* |
 | Fur Affinity | furaffinity:*ID* | furaffinity.net/user/*ID* |
-| Tumblr | tumblr:*ID* | pixiv.net/users/*ID* |
-| DeviantArt | deviantart:*ID* | *ID*.tumblr.com |
+| Tumblr | tumblr:*ID* | *ID*.tumblr.com |
+| DeviantArt | deviantart:*ID* | deviantart.com/*ID* |
 
 </details>
 
