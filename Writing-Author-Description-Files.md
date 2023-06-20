@@ -137,7 +137,7 @@ Make avatars of standard size as much as possible. If the original avatar is sma
 
 The size of the avatar file must not exceed 10KiB, and no significant distortion (ringing effect, square effect, tonal separation, noise, etc.) must occur when compressing image.
 
-Author avatar images should always be stored in [games/assets/_avatar](https://github.com/FurryGamesIndex/games/tree/master/assets/_avatar) and named with the author identifier.
+Author avatar images should usually be stored in [games/assets/_avatar](https://github.com/FurryGamesIndex/games/tree/master/assets/_avatar) and named with the author identifier.
 
 ### Links Attribute (links)
 

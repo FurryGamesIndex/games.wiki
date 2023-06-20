@@ -286,7 +286,7 @@ If the author is not a core author of the game and is not associated with anothe
     role: [ role ]
 ```
 
-You can use `avatar` sub-attribute to specify an avatar image for the author. The naming, specification and location of this image should follow [the rules for avatars in Writing Author Description Files](https://github.com/FurryGamesIndex/games/wiki/Writing-Author-Description-Files#avatar-attribute-avatar).
+You can use `avatar` sub-attribute to specify an avatar image for the author. The naming, specification of this image should follow [the rules for avatars in Writing Author Description Files](https://github.com/FurryGamesIndex/games/wiki/Writing-Author-Description-Files#avatar-attribute-avatar), and store it in the [games/assets](https://github.com/FurryGamesIndex/games/tree/master/assets) folder named by the game identifier (if it does not exist, you need to create it yourself).
 
 You can also use `link-uri` sub-attribute to link a social platform page for the author, and the author's name will be hyperlinked in that game page.
 
@@ -757,8 +757,8 @@ We have also created URI shorthands for commonly links. Writing shorthand of URL
 | Youtube | youtube:*ID* | youtube.com/*ID* |
 | Pixiv | pixiv:*ID* | pixiv.net/users/*ID* |
 | Fur Affinity | furaffinity:*ID* | furaffinity.net/user/*ID* |
-| Tumblr | tumblr:*ID* | pixiv.net/users/*ID* |
-| DeviantArt | deviantart:*ID* | *ID*.tumblr.com |
+| Tumblr | tumblr:*ID* | *ID*.tumblr.com |
+| DeviantArt | deviantart:*ID* | deviantart.com/*ID* |
 | FGI misc page | FGI-misc-page:*ID* | (FGI games repository) misc-pages/*ID*.md |
 
 </details>
@@ -796,7 +796,7 @@ In terms of specifications, the standard (maximum) size of a thumbnail is 360px 
 
 Make thumbnails of standard size specifications as much as possible. If the original thumbnail is smaller than the standard size, the picture should be kept 15:7 in aspect ratio by cropping the picture, and the original picture should not be forced to be enlarged. If the original thumbnail is larger than the standard size, it should be reduced, cropped, etc. to make it conform to the standard size.
 
-The thumbnail file name is unified as `thumbnail`, and the format suffix is filled in according to the case.
+The thumbnail file name is unified as `thumbnail`, and the format suffix is filled in according to the case. The thumbnail file should be stored in the [games/assets](https://github.com/FurryGamesIndex/games/tree/master/assets) folder named by the game identifier (if it does not exist, you need to create it yourself).
 
 The thumbnail file size must not exceed 100 KiB, and no significant distortion (ringing effect, square effect, tonal separation, noise, etc.) must occur when compressing image.
 
