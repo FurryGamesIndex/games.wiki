@@ -625,6 +625,7 @@ Used to indicate the platform on which the game is distributed (available).
 | itchio | itch.io |
 | google-play | Google Play |
 | apple-appstore | App Store |
+| afdian | AFDIAN |
 | patreon | Patreon |
 | epic | Epic Games Store |
 | gog | GOG.com |
@@ -732,6 +733,7 @@ We have created "Stock Link" for common links. By writing stock Links in the `na
 | .pixiv | Pixiv |
 | .discord | Discord |
 | .youtube | Youtube |
+| .afdian | AFDIAN |
 | .unofficial-patch-en | Unofficial English patch |
 | .unofficial-version-en | Unofficial English version |
 | .unofficial-patch-zh | Unofficial Chinese patch |
