@@ -756,6 +756,7 @@ We have also created URI shorthands for commonly links. Writing shorthand of URL
 | Facebook | facebook:*ID* | facebook.com/*ID* |
 | Discord | discord:*ID* | discord.gg/*ID* |
 | Patreon | patreon:*ID* | patreon.com/*ID* |
+| AFDIAN | afdian:*ID* | afdian.net/a/*ID* |
 | Youtube | youtube:*ID* | youtube.com/*ID* |
 | Pixiv | pixiv:*ID* | pixiv.net/users/*ID* |
 | Fur Affinity | furaffinity:*ID* | furaffinity.net/user/*ID* |
