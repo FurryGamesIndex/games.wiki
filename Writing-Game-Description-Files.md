@@ -44,7 +44,7 @@ flowchart LR
 - [**Judging Game Qualification**](#judging-game-qualification)
   - [Game Admittance Criterion for Pull Requests](#game-admittance-criterion-for-pull-requests)
 - [**Writing a Meta Game Description File**](#writing-a-meta-game-description-file)
-  - [Pre-generating data files using Python library](#pre-generating-data-files-using-python-library)
+  - [Using Python Library to Pre-generate Data Files](#using-python-library-to-pre-generate-data-files)
   - [Understanding FGI Games Database](#understanding-fgi-games-database)
   - [Requirements for Writing Description Files](#requirements-for-writing-description-files)
   - [Game Identifier](#game-identifier)
