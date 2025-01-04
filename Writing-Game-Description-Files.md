@@ -81,26 +81,27 @@ If the game you want to request does not meet the admittance criterion, we will 
 
 ## Writing a Meta Game Description File
 
-### Pre-generating data files using Python library
+### Using Python Library to Pre-generate Data Files
 
 We can use [GameYamlSpiderAndGenerator](https://github.com/FurryGamesIndex/GameYamlSpiderAndGenerator) to help generate a basic YAML data file.
-It can help coders to improve the efficiency of writing data files and reduce the time spent on mechanical actions.
+
+It can help editors improve their efficiency in writing data files and reduce time spent on repetitive tasks.
 
 #### Installation
 
-- Install [Python 3.10+](https://www.python.org/downloads/) or above
+- Install [Python 3.11+](https://www.python.org/downloads/) or above
 - Install [GameYamlSpiderAndGenerator](https://github.com/FurryGamesIndex/GameYamlSpiderAndGenerator)
-- - `pip install gameyamlspiderandgenerator -i https://pypi.org/simple`
+- `pip install gameyamlspiderandgenerator -i https://pypi.org/simple`
 
-#### Use
+#### Usage
 
 ```bash
-python3.10 -m gameyamlspiderandgenerator https://store.steampowered.com/app/290340/Armello/
+python -m gameyamlspiderandgenerator https://store.steampowered.com/app/290340/Armello/
 ```
-If you encounter a network failure, try [writing a set of configuration files to specify a proxy](https://github.com/FurryGamesIndex/GameYamlSpiderAndGenerator#create-a-new-configuration-file) yourself.
+
+If you encounter network connectivity issues, you can try to [write your own configuration file to specify a proxy](https://github.com/FurryGamesIndex/GameYamlSpiderAndGenerator#create-a-new-configuration-file).
 
 For more information: [Wiki](https://github.com/FurryGamesIndex/GameYamlSpiderAndGenerator/wiki/API-Reference)
-
 ### Understanding FGI Games Database
 
 #### Materials for Generating Game Pages
